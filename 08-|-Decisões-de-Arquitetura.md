@@ -2,4 +2,4 @@
 ### •	Angular
 ### •	.NETCORE
 ### •	SQL
-## As escolhas foram baseadas em suas funcionalidades, praticidade e também pela experiência da equipe, sem conta que são tecnologias que estão super populares no cotidiano de diversos desenvolvedores e empresas.
+## As escolhas foram baseadas em suas funcionalidades, praticidade e também pela experiência da equipe, sem contar que são tecnologias que estão super populares no cotidiano de diversos desenvolvedores e empresas.
